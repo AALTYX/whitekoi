@@ -45,7 +45,7 @@ h2{margin:0;font:400 clamp(34px,4vw,52px)/1.05 'Rammetto One',serif}
 .head p{margin:0;max-width:400px;font-size:15px;color:#a19b91}
 .grid{display:flex;flex-wrap:wrap;gap:64px 32px}
 .card{flex:1 1 300px;display:flex;flex-direction:column;gap:24px}
-.work{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:6px;background:#1b1a17}
+
 .who{display:flex;align-items:center;gap:16px}.who img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none;background:#1b1a17}
 .who div{display:flex;flex-direction:column;gap:2px}h3{margin:0;font:400 24px/1.1 'Rammetto One',serif}.who span{font-size:13px;color:#a19b91}
 .info{display:flex;flex-direction:column;gap:8px;padding-top:18px;border-top:1px solid #2a2825}
@@ -87,6 +87,17 @@ html[lang="ja"] h2,html[lang="ja"] h3{font-family:'Rammetto One','Potta One',ser
 html[lang="ja"] h1{word-break:keep-all}html[lang="ja"] .lead,html[lang="ja"] .info p{word-break:auto-phrase;line-break:strict}
 html[lang="ja"] .lead{line-height:1.9;letter-spacing:.03em}
 @media (max-width:420px){header .in{gap:12px}.right{gap:12px}.brand{gap:8px}.brand img{height:15px}.lang select{padding:5px 9px}}
+.gal{position:relative;border-radius:6px;overflow:hidden;background:#1b1a17}
+.track{display:flex;aspect-ratio:3/4;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;outline:none}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;height:100%;min-width:0;object-fit:cover;display:block;scroll-snap-align:center;scroll-snap-stop:always}
+.gal .nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(21,20,18,.6);color:#ece7df;font-size:26px;line-height:1;cursor:pointer;opacity:0;transition:opacity .25s;backdrop-filter:blur(4px)}
+.gal .prev{left:10px}.gal .next{right:10px}
+.gal:hover .nav,.gal .nav:focus-visible{opacity:1}.gal .nav[disabled]{opacity:0!important;pointer-events:none}
+@media (hover:none){.gal .nav{opacity:.85;width:34px;height:34px;font-size:22px}}
+.dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(236,231,223,.4);transition:background .25s,transform .25s}.dots i.on{background:#ece7df;transform:scale(1.25)}
+.gal.single .nav,.gal.single .dots{display:none}
 </style>
 </head>
 <body>
@@ -118,19 +129,19 @@ html[lang="ja"] .lead{line-height:1.9;letter-spacing:.03em}
 <div class="head"><h2 data-i="h2">Artistas da casa</h2></div>
 <div class="grid">
 <article class="card">
-<img class="work" src="trabalho-domingos.jpg" alt="Tatuagem de Domingos" loading="lazy" width="1000" height="1333">
+<div class="gal"><div class="track" tabindex="0" aria-label="Tatuagem de Domingos"><img src="domingos-1.webp" alt="Tatuagem de Domingos (1/10)" width="900" height="1200"><img src="domingos-2.webp" alt="Tatuagem de Domingos (2/10)" width="900" height="1200" loading="lazy"><img src="domingos-3.webp" alt="Tatuagem de Domingos (3/10)" width="900" height="1200" loading="lazy"><img src="domingos-4.webp" alt="Tatuagem de Domingos (4/10)" width="900" height="1200" loading="lazy"><img src="domingos-5.webp" alt="Tatuagem de Domingos (5/10)" width="900" height="1200" loading="lazy"><img src="domingos-6.webp" alt="Tatuagem de Domingos (6/10)" width="900" height="1200" loading="lazy"><img src="domingos-7.webp" alt="Tatuagem de Domingos (7/10)" width="900" height="1200" loading="lazy"><img src="domingos-8.webp" alt="Tatuagem de Domingos (8/10)" width="900" height="1200" loading="lazy"><img src="domingos-9.webp" alt="Tatuagem de Domingos (9/10)" width="900" height="1200" loading="lazy"><img src="domingos-10.webp" alt="Tatuagem de Domingos (10/10)" width="900" height="1200" loading="lazy"></div><button class="nav prev" type="button" aria-label="Anterior">&#8249;</button><button class="nav next" type="button" aria-label="Seguinte">&#8250;</button><div class="dots" aria-hidden="true"></div></div>
 <div class="who"><img src="foto-domingos.jpg" alt="Domingos" loading="lazy" width="56" height="56"><div><h3>Domingos</h3><span data-i="cofounder">Co-fundador</span></div></div>
 <div class="info"><div class="tags"><span class="tag" style="--c:242,184,181" data-i="t:Japonês tradicional">Japonês tradicional</span><span class="tag" style="--c:232,201,160" data-i="t:Irezumi">Irezumi</span></div><p data-i="d1">Projetos grandes em estilo japonês: mangas, costas e peito.</p>
 <div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Domingos." target="_blank" rel="noopener" data-i="bk:Domingos" data-wa="Domingos">Marcar com o Domingos</a><a class="muted" href="https://www.instagram.com/domingos_tattoo/" target="_blank" rel="noopener">@domingos_tattoo</a></div></div>
 </article>
 <article class="card">
-<img class="work" src="trabalho-wallison.jpg" alt="Tatuagem de Wallison Amorim" loading="lazy" width="1000" height="1333">
+<div class="gal"><div class="track" tabindex="0" aria-label="Tatuagem de Wallison Amorim"><img src="wallison-9.webp" alt="Tatuagem de Wallison Amorim (1/10)" width="900" height="1200"><img src="wallison-1.webp" alt="Tatuagem de Wallison Amorim (2/10)" width="900" height="1200" loading="lazy"><img src="wallison-2.webp" alt="Tatuagem de Wallison Amorim (3/10)" width="900" height="1200" loading="lazy"><img src="wallison-3.webp" alt="Tatuagem de Wallison Amorim (4/10)" width="900" height="1200" loading="lazy"><img src="wallison-4.webp" alt="Tatuagem de Wallison Amorim (5/10)" width="900" height="1200" loading="lazy"><img src="wallison-5.webp" alt="Tatuagem de Wallison Amorim (6/10)" width="900" height="1200" loading="lazy"><img src="wallison-6.webp" alt="Tatuagem de Wallison Amorim (7/10)" width="900" height="1200" loading="lazy"><img src="wallison-7.webp" alt="Tatuagem de Wallison Amorim (8/10)" width="900" height="1200" loading="lazy"><img src="wallison-10.webp" alt="Tatuagem de Wallison Amorim (9/10)" width="900" height="1200" loading="lazy"><img src="wallison-8.webp" alt="Tatuagem de Wallison Amorim (10/10)" width="900" height="1200" loading="lazy"></div><button class="nav prev" type="button" aria-label="Anterior">&#8249;</button><button class="nav next" type="button" aria-label="Seguinte">&#8250;</button><div class="dots" aria-hidden="true"></div></div>
 <div class="who"><img src="foto-wallison.jpg" alt="Wallison Amorim" loading="lazy" width="56" height="56"><div><h3>Wallison Amorim</h3><span data-i="artist">Artista</span></div></div>
 <div class="info"><div class="tags"><span class="tag" style="--c:243,220,154" data-i="t:Tradicional">Tradicional</span><span class="tag" style="--c:185,217,192" data-i="t:Oriental">Oriental</span><span class="tag" style="--c:184,212,238" data-i="t:Fine line">Fine line</span></div><p data-i="d2">Tradicional a cores, fine line e folhas de flash desenhadas por ele.</p>
 <div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Wallison." target="_blank" rel="noopener" data-i="bk:Wallison" data-wa="Wallison">Marcar com o Wallison</a><a class="muted" href="https://www.instagram.com/wallisonamorimtattoo/" target="_blank" rel="noopener">@wallisonamorimtattoo</a></div></div>
 </article>
 <article class="card">
-<img class="work" src="trabalho-nubla.jpg" alt="Tatuagem de Nubla" loading="lazy" width="1000" height="1333">
+<div class="gal"><div class="track" tabindex="0" aria-label="Tatuagem de Nubla"><img src="nubla-1.webp" alt="Tatuagem de Nubla (1/10)" width="900" height="1200"><img src="nubla-2.webp" alt="Tatuagem de Nubla (2/10)" width="900" height="1200" loading="lazy"><img src="nubla-3.webp" alt="Tatuagem de Nubla (3/10)" width="900" height="1200" loading="lazy"><img src="nubla-4.webp" alt="Tatuagem de Nubla (4/10)" width="900" height="1200" loading="lazy"><img src="nubla-5.webp" alt="Tatuagem de Nubla (5/10)" width="900" height="1200" loading="lazy"><img src="nubla-6.webp" alt="Tatuagem de Nubla (6/10)" width="900" height="1200" loading="lazy"><img src="nubla-7.webp" alt="Tatuagem de Nubla (7/10)" width="900" height="1200" loading="lazy"><img src="nubla-8.webp" alt="Tatuagem de Nubla (8/10)" width="900" height="1200" loading="lazy"><img src="nubla-10.webp" alt="Tatuagem de Nubla (9/10)" width="900" height="1200" loading="lazy"><img src="nubla-9.webp" alt="Tatuagem de Nubla (10/10)" width="900" height="1200" loading="lazy"></div><button class="nav prev" type="button" aria-label="Anterior">&#8249;</button><button class="nav next" type="button" aria-label="Seguinte">&#8250;</button><div class="dots" aria-hidden="true"></div></div>
 <div class="who"><img src="foto-nubla.jpg" alt="Nubla" loading="lazy" width="56" height="56"><div><h3>Nubla</h3><span data-i="artist">Artista</span></div></div>
 <div class="info"><div class="tags"><span class="tag" style="--c:207,196,234" data-i="t:Blackwork">Blackwork</span><span class="tag" style="--c:230,191,220" data-i="t:Ornamental">Ornamental</span><span class="tag" style="--c:191,227,224" data-i="t:Lettering">Lettering</span></div><p data-i="d3">Peças a preto que acompanham as linhas do corpo, do floral ao ornamental e ao lettering.</p>
 <div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Nubla." target="_blank" rel="noopener" data-i="bk:Nubla" data-wa="Nubla">Marcar com a Nubla</a><a class="muted" href="https://www.instagram.com/nubla.arte/" target="_blank" rel="noopener">@nubla.arte</a></div></div>
@@ -181,6 +192,17 @@ html[lang="ja"] .lead{line-height:1.9;letter-spacing:.03em}
   }
   var lamp=document.querySelector('.k-lamp'),sw=lamp&&lamp.querySelector('.k-sway');
   if(sw){var t=function(e){if(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' ')return;e.preventDefault();var off=lamp.classList.toggle('lamp-off');sw.setAttribute('aria-pressed',off);sw.setAttribute('aria-label',off?T[cur].on:T[cur].off);};sw.addEventListener('click',t);sw.addEventListener('keydown',t);}
+  document.querySelectorAll('.gal').forEach(function(g){
+    var tr=g.querySelector('.track'),imgs=tr.querySelectorAll('img'),dots=g.querySelector('.dots'),pv=g.querySelector('.prev'),nx=g.querySelector('.next');
+    if(imgs.length<2){g.classList.add('single');return}
+    for(var i=0;i<imgs.length;i++)dots.appendChild(document.createElement('i'));
+    function idx(){return Math.round(tr.scrollLeft/tr.clientWidth)}
+    function upd(){var k=idx();[].forEach.call(dots.children,function(d,j){d.classList.toggle('on',j===k)});pv.disabled=k===0;nx.disabled=k===imgs.length-1}
+    function go(d){tr.scrollTo({left:(idx()+d)*tr.clientWidth,behavior:'smooth'})}
+    pv.addEventListener('click',function(){go(-1)});nx.addEventListener('click',function(){go(1)});
+    tr.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+    var t;tr.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(upd,60)},{passive:true});upd();
+  });
 })();
 </script>
 </body>
