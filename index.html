@@ -12,28 +12,29 @@
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Hanken+Grotesk:wght@400;500&family=Rammetto+One&family=Ceviche+One&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500&text=%E3%80%81%E3%80%82%E3%81%97%E3%81%9D%E3%81%A4%E3%81%A6%E3%81%AE%E3%82%B8%E3%83%93%E3%83%A7%E3%83%B3%E4%BA%8C%E5%85%B1%E7%89%A9%E7%99%BD%E8%AA%9E%E9%80%9A%E9%81%93%E9%AF%89&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Anton+SC&family=Rammetto+One&family=Potta+One&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500&text=%E3%80%81%E3%80%82%E3%81%97%E3%81%9D%E3%81%A4%E3%81%A6%E3%81%AE%E3%82%A2%E3%82%A3%E3%82%B8%E3%82%B9%E3%83%86%E3%83%88%E3%83%93%E3%83%A7%E3%83%B3%E3%83%BC%E4%BA%8C%E5%85%B1%E7%89%A9%E7%99%BD%E8%AA%9E%E9%80%9A%E9%81%93%E9%AF%89&display=swap">
 <style>
 html{scroll-behavior:smooth}html,body{overflow-x:hidden}
-body{margin:0;background:#151412 url(nuvens.webp) top center/1100px auto repeat;color:#ece7df;font:16px/1.65 'Hanken Grotesk',system-ui,sans-serif;position:relative}
+body{margin:0;background:#151412 url(nuvens.webp) top center/1100px auto repeat;color:#ece7df;font:16px/1.65 'Potta One',system-ui,sans-serif;position:relative}
 section[id]{scroll-margin-top:24px}
 a{color:#ece7df;text-decoration:underline;text-decoration-color:rgba(236,231,223,.3);text-underline-offset:5px;text-decoration-thickness:1px;transition:text-decoration-color .3s}a:hover{text-decoration-color:#ece7df}
 :focus-visible{outline:1px solid #ece7df;outline-offset:4px}
 header .in{max-width:1180px;margin:0 auto;padding:18px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
-.brand span{font-family:'Shippori Mincho',serif;font-size:18px}.brand img{height:17px;width:auto}
+.brand span{font-family:'Shippori Mincho',serif;font-size:18px;white-space:nowrap}.brand img{height:17px;width:auto}
 nav a{text-decoration:none;color:#a19b91;font-size:14px}nav a:hover{color:#ece7df}
 .mark{font-size:14px;min-height:44px;display:inline-flex;align-items:center}
-@media (max-width:720px){nav{display:none}}
+nav{display:flex;align-items:center;gap:20px;align-self:stretch}.lamp-slot{position:relative;width:56px;align-self:stretch}nav .jp{font-family:'Shippori Mincho',serif;font-size:15px}
+@media (max-width:720px){nav a{display:none}}
 #topo{padding:clamp(40px,6vw,80px) max(5vw,20px) clamp(72px,9vw,128px)}
 #topo .in{max-width:860px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:36px}
 .logo{display:block;width:min(460px,78vw);height:auto}
 .hero{display:flex;flex-direction:column;align-items:center;gap:22px}
-h1{margin:0;font:400 clamp(28px,3.4vw,44px)/1.08 'Instrument Serif',serif;letter-spacing:-.01em;display:grid;justify-items:center;text-wrap:balance}
-.lead{margin:0;max-width:540px;font:400 21px/1.5 'Ceviche One',cursive;letter-spacing:.01em;color:#a19b91;text-wrap:pretty}
+h1{margin:0;font:400 clamp(28px,3.4vw,44px)/1.12 'Anton SC',sans-serif;letter-spacing:.01em;color:#e6e0d6;text-shadow:-1px -1px 0 rgba(255,255,255,.55),1px 1px 0 rgba(0,0,0,.9),2px 2px 1px rgba(0,0,0,.55),3px 4px 8px rgba(0,0,0,.45);display:grid;justify-items:center;text-wrap:balance}
+.lead{margin:0;max-width:540px;font:400 19px/1.6 'Potta One',sans-serif;letter-spacing:.01em;color:#a19b91;text-wrap:pretty}
 .ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 32px;margin-top:6px}
-.pill{background:#ece7df;color:#151412;font-weight:500;font-size:15px;padding:13px 26px;border-radius:999px;min-height:48px;box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none;transition:background .3s}.pill:hover{background:#fff}
+.pill{background:#ece7df;color:#151412;font-size:15px;padding:13px 26px;border-radius:999px;min-height:48px;box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none;transition:background .3s}.pill:hover{background:#fff}
 .col{display:flex;flex-direction:column;align-items:flex-start}.col a{font-size:15px;min-height:44px;display:inline-flex;align-items:center}
 .status{margin:0;display:flex;align-items:center;gap:10px;font-size:13px;color:#a19b91}
 .dot{width:8px;height:8px;border-radius:50%;box-sizing:border-box;display:inline-block;background:#050505;border:1px solid rgba(236,231,223,.28);box-shadow:0 0 6px 1px rgba(236,231,223,.18)}.dot.on{background:#fff;border-color:#fff;box-shadow:0 0 6px 2px rgba(255,255,255,.75),0 0 14px 4px rgba(255,255,255,.25);animation:k-pulse 2.6s ease-in-out infinite}@keyframes k-pulse{50%{box-shadow:0 0 4px 1px rgba(255,255,255,.55),0 0 9px 2px rgba(255,255,255,.15)}}@media (prefers-reduced-motion:reduce){.dot.on{animation:none}}
@@ -63,7 +64,7 @@ h2{margin:0;font:400 clamp(34px,4vw,52px)/1.05 'Rammetto One',serif}
 @keyframes jp-in{from{opacity:0;filter:blur(6px)}to{opacity:1;filter:blur(0)}}
 @keyframes jp-out{from{opacity:1;filter:blur(0);transform:none}to{opacity:0;filter:blur(9px);transform:translate(var(--dx),var(--dy)) rotate(var(--r)) scale(1.25)}}
 @keyframes pt-in{from{opacity:0;filter:blur(9px);transform:translateY(var(--dy)) scale(.92)}to{opacity:1;filter:blur(0);transform:none}}
-.k-lamp{position:absolute;top:0;left:clamp(150px,70%,640px);width:0;height:0;z-index:6;pointer-events:none}
+.k-lamp{position:absolute;top:-18px;left:50%;width:0;height:0;z-index:6;pointer-events:none}
 .k-glow{position:absolute;left:-280px;top:-243px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle closest-side,rgba(255,160,60,.38) 0%,rgba(255,142,46,.22) 24%,rgba(255,128,36,.09) 52%,rgba(255,120,30,0) 100%);mix-blend-mode:screen;opacity:0;animation:k-on 2.4s ease-out 1.1s forwards,k-flick 6s ease-in-out 3.5s infinite}
 .k-sway{position:absolute;left:0;top:0;transform-origin:0 0;opacity:0;animation:k-on 1.6s ease-out .8s forwards,k-sway 8s ease-in-out 2.4s infinite}
 .k-cord{position:absolute;left:-.5px;top:0;width:1px;height:10px;background:linear-gradient(#8a4a1c,#d9822f)}
@@ -73,28 +74,40 @@ h2{margin:0;font:400 clamp(34px,4vw,52px)/1.05 'Rammetto One',serif}
 @keyframes k-flick{0%,100%{opacity:1}45%{opacity:.86}60%{opacity:.97}78%{opacity:.9}}
 @keyframes k-sway{0%,100%{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.k-in,.k-in2{animation:none}.k-jp{display:none}.k-pt span span{animation:none;opacity:1}.k-glow,.k-sway{animation:none;opacity:1}}
+.k-sway{pointer-events:auto;cursor:pointer;-webkit-tap-highlight-color:transparent}.k-sway::before{content:"";position:absolute;left:-26px;top:0;width:52px;height:110px}
+.k-glow,.k-core{transition:opacity .5s ease}.k-lantern{transition:filter .5s ease}
+.lamp-off .k-glow{animation:none;opacity:0}.lamp-off .k-core{opacity:0}.lamp-off .k-lantern{filter:brightness(.38) saturate(.55)}
+.right{display:flex;align-items:center;gap:18px}
+.lang select{appearance:none;-webkit-appearance:none;background:transparent;color:#a19b91;border:1px solid #2a2825;border-radius:999px;padding:6px 12px;font:13px/1 'Potta One',sans-serif;cursor:pointer;min-height:32px}
+.lang select:hover,.lang select:focus{color:#ece7df;border-color:#4a4640}.lang option{background:#151412;color:#ece7df}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+h1,h2,h3{font-synthesis:none}
+html[lang="ja"] h1{font-family:'Anton SC','Potta One',sans-serif;letter-spacing:.04em}
+html[lang="ja"] h2,html[lang="ja"] h3{font-family:'Rammetto One','Potta One',serif}
+html[lang="ja"] h1{word-break:keep-all}html[lang="ja"] .lead,html[lang="ja"] .info p{word-break:auto-phrase;line-break:strict}
+html[lang="ja"] .lead{line-height:1.9;letter-spacing:.03em}
+@media (max-width:420px){header .in{gap:12px}.right{gap:12px}.brand{gap:8px}.brand img{height:15px}.lang select{padding:5px 9px}}
 </style>
 </head>
 <body>
-<div class="k-lamp" aria-hidden="true"><div class="k-glow"></div><div class="k-sway"><div class="k-cord"></div><img class="k-lantern" src="lanterna.png" alt=""><div class="k-core"></div></div></div>
 
 <header><div class="in">
 <a class="brand" href="#topo"><span>白鯉</span><img src="whitekoi-texto.png" alt="White Koi" width="900" height="161"></a>
-<nav aria-label="Secções"><a href="#artistas">Artistas</a></nav>
-<a class="mark" href="https://wa.me/351939775873" target="_blank" rel="noopener">Marcar</a>
+<nav aria-label="Secções"><a href="#artistas" data-i="nav">Artistas</a><span class="lamp-slot"><div class="k-lamp"><div class="k-glow"></div><div class="k-sway" role="button" tabindex="0" aria-label="Apagar a luz" aria-pressed="false"><div class="k-cord"></div><img class="k-lantern" src="lanterna.png" alt=""><div class="k-core"></div></div></div></span><a href="#artistas" lang="ja" class="jp">アーティスト</a></nav>
+<div class="right"><label class="lang"><span class="sr">Idioma</span><select id="lang" aria-label="Idioma / Language"><option value="pt">PT</option><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="ja">日本語</option></select></label><a class="mark" href="https://wa.me/351939775873" target="_blank" rel="noopener" data-i="book">Marcar</a></div>
 </div></header>
 
 <main>
 <section id="topo"><div class="in">
 <img class="logo k-in" src="logo.webp" alt="White Koi" width="1400" height="1711">
 <div class="hero k-in2">
-<h1 aria-label="Duas histórias, dois caminhos e uma visão em comum."><span class="k-jp" lang="ja" aria-hidden="true"><span class="k-w"><span style="--dx:2px;--dy:-17px;--r:13deg;--d:4.52s">二</span><span style="--dx:3px;--dy:-20px;--r:2deg;--d:4.44s">つ</span><span style="--dx:-14px;--dy:-29px;--r:11deg;--d:4.06s">の</span><span style="--dx:14px;--dy:-15px;--r:11deg;--d:3.7s">物</span><span style="--dx:2px;--dy:-25px;--r:-10deg;--d:3.6s">語</span><span style="--dx:25px;--dy:-12px;--r:6deg;--d:3.55s">、</span></span><span class="k-w"><span style="--dx:-1px;--dy:-20px;--r:6deg;--d:4.31s">二</span><span style="--dx:15px;--dy:-29px;--r:5deg;--d:3.52s">つ</span><span style="--dx:7px;--dy:-32px;--r:-13deg;--d:3.54s">の</span><span style="--dx:-11px;--dy:-15px;--r:-14deg;--d:4.36s">道</span><span style="--dx:-6px;--dy:-20px;--r:4deg;--d:4.43s">、</span></span><span class="k-w"><span style="--dx:7px;--dy:-27px;--r:6deg;--d:3.82s">そ</span><span style="--dx:-26px;--dy:-13px;--r:-12deg;--d:4.0s">し</span><span style="--dx:-9px;--dy:-21px;--r:3deg;--d:4.6s">て</span><span style="--dx:-21px;--dy:-12px;--r:-6deg;--d:3.85s">共</span><span style="--dx:-12px;--dy:-18px;--r:-5deg;--d:3.53s">通</span><span style="--dx:10px;--dy:-10px;--r:-11deg;--d:3.94s">の</span><span style="--dx:-8px;--dy:-22px;--r:-12deg;--d:4.55s">ビ</span><span style="--dx:17px;--dy:-34px;--r:-8deg;--d:3.73s">ジ</span><span style="--dx:-23px;--dy:-19px;--r:-2deg;--d:4.58s">ョ</span><span style="--dx:-1px;--dy:-21px;--r:-12deg;--d:4.12s">ン</span><span style="--dx:-14px;--dy:-10px;--r:7deg;--d:3.8s">。</span></span></span><span class="k-pt" aria-hidden="true"><span class="k-w"><span style="--d:5.02s;--dy:13px">D</span><span style="--d:5.04s;--dy:14px">u</span><span style="--d:5.27s;--dy:9px">a</span><span style="--d:5.15s;--dy:9px">s</span></span> <span class="k-w"><span style="--d:5.16s;--dy:15px">h</span><span style="--d:5.4s;--dy:10px">i</span><span style="--d:5.41s;--dy:11px">s</span><span style="--d:5.39s;--dy:11px">t</span><span style="--d:5.57s;--dy:10px">ó</span><span style="--d:5.46s;--dy:14px">r</span><span style="--d:5.43s;--dy:14px">i</span><span style="--d:5.69s;--dy:8px">a</span><span style="--d:5.55s;--dy:17px">s</span><span style="--d:5.6s;--dy:8px">,</span></span> <span class="k-w"><span style="--d:5.61s;--dy:14px">d</span><span style="--d:5.85s;--dy:17px">o</span><span style="--d:5.8s;--dy:9px">i</span><span style="--d:5.69s;--dy:10px">s</span></span> <span class="k-w"><span style="--d:5.77s;--dy:12px">c</span><span style="--d:5.76s;--dy:17px">a</span><span style="--d:5.88s;--dy:12px">m</span><span style="--d:5.94s;--dy:9px">i</span><span style="--d:5.9s;--dy:17px">n</span><span style="--d:6.08s;--dy:8px">h</span><span style="--d:6.11s;--dy:13px">o</span><span style="--d:6.16s;--dy:10px">s</span></span> <span class="k-w"><span style="--d:6.28s;--dy:15px">e</span></span> <span class="k-w"><span style="--d:6.29s;--dy:10px">u</span><span style="--d:6.34s;--dy:10px">m</span><span style="--d:6.32s;--dy:12px">a</span></span> <span class="k-w"><span style="--d:6.43s;--dy:17px">v</span><span style="--d:6.3s;--dy:11px">i</span><span style="--d:6.32s;--dy:18px">s</span><span style="--d:6.56s;--dy:11px">ã</span><span style="--d:6.53s;--dy:14px">o</span></span> <span class="k-w"><span style="--d:6.62s;--dy:17px">e</span><span style="--d:6.46s;--dy:8px">m</span></span> <span class="k-w"><span style="--d:6.51s;--dy:8px">c</span><span style="--d:6.65s;--dy:12px">o</span><span style="--d:6.62s;--dy:14px">m</span><span style="--d:6.66s;--dy:17px">u</span><span style="--d:6.76s;--dy:16px">m</span><span style="--d:6.72s;--dy:9px">.</span></span></span></h1>
-<p class="lead">Japonês tradicional, tradicional a cores e fine line, blackwork e ornamental. Cada estilo nas mãos de quem se especializou nele. Walk-ins bem-vindos.</p>
+<h1 id="h1" aria-label="Duas histórias, dois caminhos e uma visão em comum."><span class="k-jp" lang="ja" aria-hidden="true"><span class="k-w"><span style="--dx:2px;--dy:-17px;--r:13deg;--d:4.52s">二</span><span style="--dx:3px;--dy:-20px;--r:2deg;--d:4.44s">つ</span><span style="--dx:-14px;--dy:-29px;--r:11deg;--d:4.06s">の</span><span style="--dx:14px;--dy:-15px;--r:11deg;--d:3.7s">物</span><span style="--dx:2px;--dy:-25px;--r:-10deg;--d:3.6s">語</span><span style="--dx:25px;--dy:-12px;--r:6deg;--d:3.55s">、</span></span><span class="k-w"><span style="--dx:-1px;--dy:-20px;--r:6deg;--d:4.31s">二</span><span style="--dx:15px;--dy:-29px;--r:5deg;--d:3.52s">つ</span><span style="--dx:7px;--dy:-32px;--r:-13deg;--d:3.54s">の</span><span style="--dx:-11px;--dy:-15px;--r:-14deg;--d:4.36s">道</span><span style="--dx:-6px;--dy:-20px;--r:4deg;--d:4.43s">、</span></span><span class="k-w"><span style="--dx:7px;--dy:-27px;--r:6deg;--d:3.82s">そ</span><span style="--dx:-26px;--dy:-13px;--r:-12deg;--d:4.0s">し</span><span style="--dx:-9px;--dy:-21px;--r:3deg;--d:4.6s">て</span><span style="--dx:-21px;--dy:-12px;--r:-6deg;--d:3.85s">共</span><span style="--dx:-12px;--dy:-18px;--r:-5deg;--d:3.53s">通</span><span style="--dx:10px;--dy:-10px;--r:-11deg;--d:3.94s">の</span><span style="--dx:-8px;--dy:-22px;--r:-12deg;--d:4.55s">ビ</span><span style="--dx:17px;--dy:-34px;--r:-8deg;--d:3.73s">ジ</span><span style="--dx:-23px;--dy:-19px;--r:-2deg;--d:4.58s">ョ</span><span style="--dx:-1px;--dy:-21px;--r:-12deg;--d:4.12s">ン</span><span style="--dx:-14px;--dy:-10px;--r:7deg;--d:3.8s">。</span></span></span><span class="k-pt" aria-hidden="true"><span class="k-w"><span style="--d:5.02s;--dy:13px">D</span><span style="--d:5.04s;--dy:14px">u</span><span style="--d:5.27s;--dy:9px">a</span><span style="--d:5.15s;--dy:9px">s</span></span> <span class="k-w"><span style="--d:5.16s;--dy:15px">h</span><span style="--d:5.4s;--dy:10px">i</span><span style="--d:5.41s;--dy:11px">s</span><span style="--d:5.39s;--dy:11px">t</span><span style="--d:5.57s;--dy:10px">ó</span><span style="--d:5.46s;--dy:14px">r</span><span style="--d:5.43s;--dy:14px">i</span><span style="--d:5.69s;--dy:8px">a</span><span style="--d:5.55s;--dy:17px">s</span><span style="--d:5.6s;--dy:8px">,</span></span> <span class="k-w"><span style="--d:5.61s;--dy:14px">d</span><span style="--d:5.85s;--dy:17px">o</span><span style="--d:5.8s;--dy:9px">i</span><span style="--d:5.69s;--dy:10px">s</span></span> <span class="k-w"><span style="--d:5.77s;--dy:12px">c</span><span style="--d:5.76s;--dy:17px">a</span><span style="--d:5.88s;--dy:12px">m</span><span style="--d:5.94s;--dy:9px">i</span><span style="--d:5.9s;--dy:17px">n</span><span style="--d:6.08s;--dy:8px">h</span><span style="--d:6.11s;--dy:13px">o</span><span style="--d:6.16s;--dy:10px">s</span></span> <span class="k-w"><span style="--d:6.28s;--dy:15px">e</span></span> <span class="k-w"><span style="--d:6.29s;--dy:10px">u</span><span style="--d:6.34s;--dy:10px">m</span><span style="--d:6.32s;--dy:12px">a</span></span> <span class="k-w"><span style="--d:6.43s;--dy:17px">v</span><span style="--d:6.3s;--dy:11px">i</span><span style="--d:6.32s;--dy:18px">s</span><span style="--d:6.56s;--dy:11px">ã</span><span style="--d:6.53s;--dy:14px">o</span></span> <span class="k-w"><span style="--d:6.62s;--dy:17px">e</span><span style="--d:6.46s;--dy:8px">m</span></span> <span class="k-w"><span style="--d:6.51s;--dy:8px">c</span><span style="--d:6.65s;--dy:12px">o</span><span style="--d:6.62s;--dy:14px">m</span><span style="--d:6.66s;--dy:17px">u</span><span style="--d:6.76s;--dy:16px">m</span><span style="--d:6.72s;--dy:9px">.</span></span></span></h1>
+<p class="lead" data-i="lead">Japonês tradicional, tradicional a cores e fine line, blackwork e ornamental. Cada estilo nas mãos de quem se especializou nele. Walk-ins bem-vindos.</p>
 <div class="ctas">
-<a class="pill" href="#artistas">Conhecer os artistas</a>
+<a class="pill" href="#artistas" data-i="cta">Conhecer os artistas</a>
 <div class="col">
-<a href="https://wa.me/351939775873" target="_blank" rel="noopener">Marcar pelo WhatsApp</a>
-<a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Jos%C3%A9%20Augusto%20Seabra%2015A%2C%20Lisboa" target="_blank" rel="noopener">Onde é o estúdio?</a>
+<a href="https://wa.me/351939775873" target="_blank" rel="noopener" data-i="wa">Marcar pelo WhatsApp</a>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Jos%C3%A9%20Augusto%20Seabra%2015A%2C%20Lisboa" target="_blank" rel="noopener" data-i="map">Onde é o estúdio?</a>
 </div>
 </div>
 <p class="status"><span class="dot" id="dot" aria-hidden="true"></span><span id="status">Segunda a sábado, 11:00 – 19:00</span></p>
@@ -102,25 +115,25 @@ h2{margin:0;font:400 clamp(34px,4vw,52px)/1.05 'Rammetto One',serif}
 </div></section>
 
 <section id="artistas"><div class="in">
-<div class="head"><h2>Artistas</h2><p>Escolhe pelo estilo e marca diretamente com quem o faz.</p></div>
+<div class="head"><h2 data-i="h2">Artistas da casa</h2></div>
 <div class="grid">
 <article class="card">
 <img class="work" src="trabalho-domingos.jpg" alt="Tatuagem de Domingos" loading="lazy" width="1000" height="1333">
-<div class="who"><img src="foto-domingos.jpg" alt="Domingos" loading="lazy" width="56" height="56"><div><h3>Domingos</h3><span>Co-fundador</span></div></div>
-<div class="info"><div class="tags"><span class="tag" style="--c:242,184,181">Japonês tradicional</span><span class="tag" style="--c:232,201,160">Irezumi</span></div><p>Projetos grandes em estilo japonês: mangas, costas e peito.</p>
-<div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Domingos." target="_blank" rel="noopener">Marcar com o Domingos</a><a class="muted" href="https://www.instagram.com/domingos_tattoo/" target="_blank" rel="noopener">@domingos_tattoo</a></div></div>
+<div class="who"><img src="foto-domingos.jpg" alt="Domingos" loading="lazy" width="56" height="56"><div><h3>Domingos</h3><span data-i="cofounder">Co-fundador</span></div></div>
+<div class="info"><div class="tags"><span class="tag" style="--c:242,184,181" data-i="t:Japonês tradicional">Japonês tradicional</span><span class="tag" style="--c:232,201,160" data-i="t:Irezumi">Irezumi</span></div><p data-i="d1">Projetos grandes em estilo japonês: mangas, costas e peito.</p>
+<div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Domingos." target="_blank" rel="noopener" data-i="bk:Domingos" data-wa="Domingos">Marcar com o Domingos</a><a class="muted" href="https://www.instagram.com/domingos_tattoo/" target="_blank" rel="noopener">@domingos_tattoo</a></div></div>
 </article>
 <article class="card">
 <img class="work" src="trabalho-wallison.jpg" alt="Tatuagem de Wallison Amorim" loading="lazy" width="1000" height="1333">
-<div class="who"><img src="foto-wallison.jpg" alt="Wallison Amorim" loading="lazy" width="56" height="56"><div><h3>Wallison Amorim</h3><span>Artista</span></div></div>
-<div class="info"><div class="tags"><span class="tag" style="--c:243,220,154">Tradicional</span><span class="tag" style="--c:185,217,192">Oriental</span><span class="tag" style="--c:184,212,238">Fine line</span></div><p>Tradicional a cores, fine line e folhas de flash desenhadas por ele.</p>
-<div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Wallison." target="_blank" rel="noopener">Marcar com o Wallison</a><a class="muted" href="https://www.instagram.com/wallisonamorimtattoo/" target="_blank" rel="noopener">@wallisonamorimtattoo</a></div></div>
+<div class="who"><img src="foto-wallison.jpg" alt="Wallison Amorim" loading="lazy" width="56" height="56"><div><h3>Wallison Amorim</h3><span data-i="artist">Artista</span></div></div>
+<div class="info"><div class="tags"><span class="tag" style="--c:243,220,154" data-i="t:Tradicional">Tradicional</span><span class="tag" style="--c:185,217,192" data-i="t:Oriental">Oriental</span><span class="tag" style="--c:184,212,238" data-i="t:Fine line">Fine line</span></div><p data-i="d2">Tradicional a cores, fine line e folhas de flash desenhadas por ele.</p>
+<div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Wallison." target="_blank" rel="noopener" data-i="bk:Wallison" data-wa="Wallison">Marcar com o Wallison</a><a class="muted" href="https://www.instagram.com/wallisonamorimtattoo/" target="_blank" rel="noopener">@wallisonamorimtattoo</a></div></div>
 </article>
 <article class="card">
 <img class="work" src="trabalho-nubla.jpg" alt="Tatuagem de Nubla" loading="lazy" width="1000" height="1333">
-<div class="who"><img src="foto-nubla.jpg" alt="Nubla" loading="lazy" width="56" height="56"><div><h3>Nubla</h3><span>Artista</span></div></div>
-<div class="info"><div class="tags"><span class="tag" style="--c:207,196,234">Blackwork</span><span class="tag" style="--c:230,191,220">Ornamental</span><span class="tag" style="--c:191,227,224">Lettering</span></div><p>Peças a preto que acompanham as linhas do corpo, do floral ao ornamental e ao lettering.</p>
-<div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Nubla." target="_blank" rel="noopener">Marcar com a Nubla</a><a class="muted" href="https://www.instagram.com/nubla.arte/" target="_blank" rel="noopener">@nubla.arte</a></div></div>
+<div class="who"><img src="foto-nubla.jpg" alt="Nubla" loading="lazy" width="56" height="56"><div><h3>Nubla</h3><span data-i="artist">Artista</span></div></div>
+<div class="info"><div class="tags"><span class="tag" style="--c:207,196,234" data-i="t:Blackwork">Blackwork</span><span class="tag" style="--c:230,191,220" data-i="t:Ornamental">Ornamental</span><span class="tag" style="--c:191,227,224" data-i="t:Lettering">Lettering</span></div><p data-i="d3">Peças a preto que acompanham as linhas do corpo, do floral ao ornamental e ao lettering.</p>
+<div class="links"><a href="https://wa.me/351939775873?text=Ol%C3%A1%21%20Queria%20marcar%20uma%20tatuagem%20com%20Nubla." target="_blank" rel="noopener" data-i="bk:Nubla" data-wa="Nubla">Marcar com a Nubla</a><a class="muted" href="https://www.instagram.com/nubla.arte/" target="_blank" rel="noopener">@nubla.arte</a></div></div>
 </article>
 </div>
 </div></section>
@@ -132,24 +145,42 @@ h2{margin:0;font:400 clamp(34px,4vw,52px)/1.05 'Rammetto One',serif}
 
 <script>
 (function(){
+  var T={"pt": {"title": "White Koi Studio · Tatuagem em Benfica, Lisboa", "nav": "Artistas", "book": "Marcar", "h1": "Duas histórias, dois caminhos e uma visão em comum.", "lead": "Japonês tradicional, tradicional a cores e fine line, blackwork e ornamental. Cada estilo nas mãos de quem se especializou nele. Walk-ins bem-vindos.", "cta": "Conhecer os artistas", "wa": "Marcar pelo WhatsApp", "map": "Onde é o estúdio?", "h2": "Artistas da casa", "cofounder": "Co-fundador", "artist": "Artista", "t": {"Japonês tradicional": "Japonês tradicional", "Irezumi": "Irezumi", "Tradicional": "Tradicional", "Oriental": "Oriental", "Fine line": "Fine line", "Blackwork": "Blackwork", "Ornamental": "Ornamental", "Lettering": "Lettering"}, "d1": "Projetos grandes em estilo japonês: mangas, costas e peito.", "d2": "Tradicional a cores, fine line e folhas de flash desenhadas por ele.", "d3": "Peças a preto que acompanham as linhas do corpo, do floral ao ornamental e ao lettering.", "bk": {"Domingos": "Marcar com o Domingos", "Wallison": "Marcar com o Wallison", "Nubla": "Marcar com a Nubla"}, "msg": "Olá! Queria marcar uma tatuagem com {n}.", "st": ["Aberto agora · até às 19:00", "Fechado · abre hoje às 11:00", "Fechado · abre segunda às 11:00", "Fechado · abre amanhã às 11:00", "Segunda a sábado, 11:00 – 19:00"], "on": "Acender a luz", "off": "Apagar a luz"}, "en": {"title": "White Koi Studio · Tattoo studio in Benfica, Lisbon", "nav": "Artists", "book": "Book", "h1": "Two stories, two paths and one shared vision.", "lead": "Traditional Japanese, colour traditional and fine line, blackwork and ornamental. Every style in the hands of someone who specialised in it. Walk-ins welcome.", "cta": "Meet the artists", "wa": "Book on WhatsApp", "map": "Where is the studio?", "h2": "Resident artists", "cofounder": "Co-founder", "artist": "Artist", "t": {"Japonês tradicional": "Traditional Japanese", "Irezumi": "Irezumi", "Tradicional": "Traditional", "Oriental": "Oriental", "Fine line": "Fine line", "Blackwork": "Blackwork", "Ornamental": "Ornamental", "Lettering": "Lettering"}, "d1": "Large-scale Japanese work: sleeves, back pieces and chest panels.", "d2": "Colour traditional, fine line and flash sheets drawn by himself.", "d3": "Black pieces that follow the lines of the body, from floral to ornamental and lettering.", "bk": {"Domingos": "Book with Domingos", "Wallison": "Book with Wallison", "Nubla": "Book with Nubla"}, "msg": "Hi! I would like to book a tattoo with {n}.", "st": ["Open now · until 19:00", "Closed · opens today at 11:00", "Closed · opens Monday at 11:00", "Closed · opens tomorrow at 11:00", "Monday to Saturday, 11:00 – 19:00"], "on": "Turn the light on", "off": "Turn the light off"}, "es": {"title": "White Koi Studio · Estudio de tatuaje en Benfica, Lisboa", "nav": "Artistas", "book": "Reservar", "h1": "Dos historias, dos caminos y una visión en común.", "lead": "Japonés tradicional, tradicional a color y fine line, blackwork y ornamental. Cada estilo en manos de quien se especializó en él. Walk-ins bienvenidos.", "cta": "Conoce a los artistas", "wa": "Reservar por WhatsApp", "map": "¿Dónde está el estudio?", "h2": "Artistas de la casa", "cofounder": "Cofundador", "artist": "Artista", "t": {"Japonês tradicional": "Japonés tradicional", "Irezumi": "Irezumi", "Tradicional": "Tradicional", "Oriental": "Oriental", "Fine line": "Fine line", "Blackwork": "Blackwork", "Ornamental": "Ornamental", "Lettering": "Lettering"}, "d1": "Proyectos grandes de estilo japonés: mangas, espalda y pecho.", "d2": "Tradicional a color, fine line y láminas de flash dibujadas por él.", "d3": "Piezas en negro que siguen las líneas del cuerpo, del floral al ornamental y al lettering.", "bk": {"Domingos": "Reservar con Domingos", "Wallison": "Reservar con Wallison", "Nubla": "Reservar con Nubla"}, "msg": "¡Hola! Me gustaría reservar un tatuaje con {n}.", "st": ["Abierto ahora · hasta las 19:00", "Cerrado · abre hoy a las 11:00", "Cerrado · abre el lunes a las 11:00", "Cerrado · abre mañana a las 11:00", "Lunes a sábado, 11:00 – 19:00"], "on": "Encender la luz", "off": "Apagar la luz"}, "fr": {"title": "White Koi Studio · Salon de tatouage à Benfica, Lisbonne", "nav": "Artistes", "book": "Réserver", "h1": "Deux histoires, deux chemins et une vision commune.", "lead": "Japonais traditionnel, traditionnel en couleur et fine line, blackwork et ornemental. Chaque style entre les mains de celui ou celle qui s’y est spécialisé. Sans rendez-vous bienvenus.", "cta": "Découvrir les artistes", "wa": "Réserver sur WhatsApp", "map": "Où se trouve le studio ?", "h2": "Les artistes du studio", "cofounder": "Cofondateur", "artist": "Artiste", "t": {"Japonês tradicional": "Japonais traditionnel", "Irezumi": "Irezumi", "Tradicional": "Traditionnel", "Oriental": "Oriental", "Fine line": "Fine line", "Blackwork": "Blackwork", "Ornamental": "Ornemental", "Lettering": "Lettering"}, "d1": "Grands projets de style japonais : manchettes, dos et poitrine.", "d2": "Traditionnel en couleur, fine line et planches de flash qu’il dessine lui-même.", "d3": "Des pièces en noir qui suivent les lignes du corps, du floral à l’ornemental et au lettering.", "bk": {"Domingos": "Réserver avec Domingos", "Wallison": "Réserver avec Wallison", "Nubla": "Réserver avec Nubla"}, "msg": "Bonjour ! J’aimerais réserver un tatouage avec {n}.", "st": ["Ouvert maintenant · jusqu’à 19h00", "Fermé · ouvre aujourd’hui à 11h00", "Fermé · ouvre lundi à 11h00", "Fermé · ouvre demain à 11h00", "Du lundi au samedi, 11h00 – 19h00"], "on": "Allumer la lumière", "off": "Éteindre la lumière"}, "ja": {"title": "White Koi Studio｜リスボン・ベンフィカのタトゥースタジオ", "nav": "アーティスト", "book": "予約", "h1": "ふたつの物語、ふたつの道、ひとつのビジョン。", "lead": "和彫り、カラーのトラディショナルとファインライン、ブラックワークとオーナメンタル。それぞれのスタイルを、その道を専門とするアーティストが手がけます。予約なしのご来店も歓迎します。", "cta": "アーティストを見る", "wa": "WhatsAppで予約", "map": "スタジオへのアクセス", "h2": "在籍アーティスト", "cofounder": "共同創業者", "artist": "タトゥーアーティスト", "t": {"Japonês tradicional": "和彫り", "Irezumi": "刺青", "Tradicional": "トラディショナル", "Oriental": "オリエンタル", "Fine line": "ファインライン", "Blackwork": "ブラックワーク", "Ornamental": "オーナメンタル", "Lettering": "レタリング"}, "d1": "腕・背中・胸にわたる、和彫りの大きな作品を手がけます。", "d2": "カラーのトラディショナル、ファインライン、そして自ら描き下ろすフラッシュ（図案）。", "d3": "体のラインに沿うブラックのみの作品。フローラルからオーナメンタル、レタリングまで。", "bk": {"Domingos": "Domingosを指名して予約", "Wallison": "Wallisonを指名して予約", "Nubla": "Nublaを指名して予約"}, "msg": "Hi! I would like to book a tattoo with {n}. (Japanese speaker)", "st": ["営業中・19:00まで", "営業時間外・本日11:00から", "営業時間外・月曜11:00から", "営業時間外・明日11:00から", "月〜土 11:00〜19:00"], "on": "明かりをつける", "off": "明かりを消す"}};
+  var cur='pt',sel=document.getElementById('lang'),h1=document.getElementById('h1'),ptHTML=h1?h1.innerHTML:'';
+  function setLang(l){
+    if(!T[l])l='pt';cur=l;var d=T[l];document.documentElement.lang=l;document.title=d.title;if(sel)sel.value=l;
+    document.querySelectorAll('[data-i]').forEach(function(el){var k=el.getAttribute('data-i'),v;
+      if(k.indexOf('t:')===0)v=d.t[k.slice(2)];else if(k.indexOf('bk:')===0)v=d.bk[k.slice(3)];else v=d[k];if(v!=null)el.textContent=v;});
+    document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/351939775873?text='+encodeURIComponent(d.msg.replace('{n}',a.getAttribute('data-wa')));});
+    if(h1){if(l==='pt'){h1.innerHTML=ptHTML}else if(l==='ja'){h1.innerHTML=d.h1.replace(/、/g,'、<wbr>')}else{h1.textContent=d.h1}h1.setAttribute('aria-label',d.h1)}
+    var sw=document.querySelector('.k-sway'),lp=document.querySelector('.k-lamp');if(sw&&lp)sw.setAttribute('aria-label',lp.classList.contains('lamp-off')?d.on:d.off);
+    status();try{localStorage.setItem('wk-lang',l)}catch(e){}
+  }
+  if(sel)sel.addEventListener('change',function(){setLang(sel.value)});
+  var saved=null;try{saved=localStorage.getItem('wk-lang')}catch(e){}
+  var nav=(navigator.language||'pt').slice(0,2).toLowerCase();
+  var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+  var start=(T[q]?q:null)||saved||(T[nav]?nav:'pt');
   function status(){
     try{
       var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
       var g=function(k){var x=p.find(function(y){return y.type===k});return x?x.value:''};
       var wd=g('weekday'),m=parseInt(g('hour'),10)*60+parseInt(g('minute'),10),t,open=false;
-      if(wd!=='Sun'&&m>=660&&m<1140){t='Aberto agora · até às 19:00';open=true}
-      else if(wd!=='Sun'&&m<660)t='Fechado · abre hoje às 11:00';
-      else if(wd==='Sat'||wd==='Sun')t='Fechado · abre segunda às 11:00';
-      else t='Fechado · abre amanhã às 11:00';
+      var S=T[cur].st;if(wd!=='Sun'&&m>=660&&m<1140){t=S[0];open=true}
+      else if(wd!=='Sun'&&m<660)t=S[1];
+      else if(wd==='Sat'||wd==='Sun')t=S[2];
+      else t=S[3];
       document.getElementById('status').textContent=t;
       document.getElementById('dot').classList.toggle('on',open);
     }catch(e){}
   }
-  status();setInterval(status,60000);
+  setLang(start);setInterval(status,60000);
   var v=document.querySelector('#video video');
   if(v&&'IntersectionObserver' in window){
     new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()})},{threshold:.25}).observe(v);
   }
+  var lamp=document.querySelector('.k-lamp'),sw=lamp&&lamp.querySelector('.k-sway');
+  if(sw){var t=function(e){if(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' ')return;e.preventDefault();var off=lamp.classList.toggle('lamp-off');sw.setAttribute('aria-pressed',off);sw.setAttribute('aria-label',off?T[cur].on:T[cur].off);};sw.addEventListener('click',t);sw.addEventListener('keydown',t);}
 })();
 </script>
 </body>
